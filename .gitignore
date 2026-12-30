@@ -1,0 +1,9 @@
+src/
+tools/
+res/
+dist/
+build.py
+DEV.md
+*.src
+*.zip
+*.bak
